@@ -110,6 +110,8 @@ The product works in English, Korean, Japanese and Chinese.
 **[WENOTIFT](https://www.wenotift.com)**
 An AI platform where brands find, sign and run partnerships with artists. Vella is the exchange, Scena is the partner workspace and Patron is the brand workspace. Carrying live Korean and Japanese deal flow.
 
+![How WENOTIFT works: one record at the centre, connected to Vella, Scena, Patron, Cultiq and the Desk, and the features around them](wenotift-how-it-works.jpg)
+
 ![Vella brand dashboard: briefs, AI-matched opportunities, active partnerships and what needs attention](wenotift-1-vella-brand-dashboard.jpg)
 
 ![Vella partner dashboard: listings, incoming brand requests and brand demand](wenotift-2-vella-partner-dashboard.jpg)
