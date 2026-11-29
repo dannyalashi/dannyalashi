@@ -43,7 +43,7 @@ Bring a transcript, or record from your browser, and Scripta turns it into a sum
 
 ![The Scripta dashboard: what needs attention today, upcoming meetings, tasks and recent decisions](1-dashboard.jpg)
 
-<p align="center"><img src="2-dashboard-phone.jpg" width="280" alt="The same dashboard on a phone"></p>
+<p align="center"><img src="2b-home-phone.jpg" width="320" alt="Scripta's homepage on a phone">&nbsp;&nbsp;&nbsp;<img src="2-dashboard-phone.jpg" width="320" alt="The same dashboard on a phone"></p>
 
 <sub>Screens shown with sample data. The people and companies are made up.</sub>
 
@@ -84,7 +84,7 @@ Like ChatGPT or Claude, but it only knows me. Ask it about my work and it answer
 
 ![An answer is a small page: a yes or no verdict, the reasoning, and the work that proves it](site-2-answer.jpg)
 
-<p align="center"><img src="site-3-answer-phone.jpg" width="280" alt="The same answer on a phone"></p>
+<p align="center"><img src="site-4-home-phone.jpg" width="320" alt="alashi.site on a phone">&nbsp;&nbsp;&nbsp;<img src="site-3-answer-phone.jpg" width="320" alt="The same answer on a phone"></p>
 
 <details>
 <summary><b>How it works</b></summary>
@@ -206,7 +206,7 @@ A WhatsApp AI assistant and dashboard for Indonesian small businesses: cafes, re
 
 ![Sosmed AI WhatsApp inbox: Sosi drafts a reply for the owner to review before it's sent](sosmed-2-ai-inbox.jpg)
 
-<p align="center"><img src="sosmed-3-customer-menu.jpg" width="280" alt="The menu customers open on their phone to order"></p>
+<p align="center"><img src="sosmed-4-welcome-phone.jpg" width="320" alt="The shop's welcome screen customers see first">&nbsp;&nbsp;&nbsp;<img src="sosmed-3-customer-menu.jpg" width="320" alt="The menu customers open on their phone to order"></p>
 
 <sub>Sosmed AI screens use the product's built-in demo shop. The shop, people and numbers are made up.</sub>
 
