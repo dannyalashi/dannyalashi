@@ -186,8 +186,8 @@ A WhatsApp AI assistant and dashboard for Indonesian small businesses: cafes, re
 ---
 
 **Stack:** Next.js · React · TypeScript · Supabase (Postgres) · Stripe · Resend · Vercel ·
-AI from Anthropic, OpenAI, Gemini and DeepSeek, with automatic fallback · speech-to-text from xAI
+AI from seven providers (Anthropic, OpenAI, Gemini, xAI, DeepSeek, GLM and Kimi), with automatic fallback · speech-to-text from xAI
 
 The code is private. I'm happy to walk through it, and how I work with Claude Code, on a call.
 
-**Get in touch:** [LinkedIn](https://www.linkedin.com/in/aldhanyalashi/) · Full profile at [alashi.site](https://www.alashi.site) (link on request)
+**Get in touch:** [LinkedIn](https://www.linkedin.com/in/aldhanyalashi/) · Full profile at [www.alashi.site](https://www.alashi.site) (link on request)
