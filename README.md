@@ -7,17 +7,18 @@ I'm not a traditional engineer. I decide what to build, set the rules, check the
 
 Before building, I spent 15 years in product and growth, 11 of them at Bank CIMB Niaga. So I build things people can actually buy.
 
-📍 Jakarta, Indonesia · 💼 [LinkedIn](https://www.linkedin.com/in/aldhanyalashi/)
+📍 Jakarta, Indonesia (GMT+7) · 🗣️ English, Indonesian, Korean and Mandarin (basic) · 💼 [LinkedIn](https://www.linkedin.com/in/aldhanyalashi/)
 
-### At a glance
+### What I can do
 
-| | |
+| Area | Abilities |
 | --- | --- |
-| **Looking for** | AI Product Builder · AI Product Manager · Product-Led Growth · Product Marketing and Go-to-Market roles at AI and tech companies |
-| **Available** | Immediately |
-| **Where** | Remote-first from Jakarta (GMT+7). Overlaps Singapore and Australia business hours, Europe's mornings and US late afternoons |
-| **Relocation** | Open to Singapore, Dubai, the EU and the US |
-| **Languages** | English (fluent, UK-educated) · Indonesian (native) · Korean and Mandarin (basic) |
+| 🧭 **Product** | Turn an idea into a clear spec · decide what to build and what to leave out · design pricing and plans · design screens that work on phone and desktop |
+| 🛠️ **Build with AI** | Ship complete web products end to end with Claude Code: sign-in and security, team roles, payments and subscriptions, email, admin consoles, installable apps, multiple languages |
+| 🤖 **AI features** | AI that answers with checked sources · agents that suggest actions for people to approve · switching between AI providers when one fails · keeping AI costs under control · speech-to-text and translation · a WhatsApp AI assistant |
+| 🔁 **AI workflow** | Rulebooks that teach the AI from every mistake · reusable skills · teams of AI agents with clear roles · automated tests and screen checks before anything ships |
+| 📈 **Growth & go-to-market** | Performance marketing (Meta, Google, TikTok) · lifecycle and CRM · co-marketing and licensing partnerships · positioning and launch |
+| 💼 **Business** | Own a P&L and budget · build a business from zero clients · lead a team of 30+ · work in regulated industries like banking |
 
 ### Impact in numbers
 
