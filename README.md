@@ -5,7 +5,7 @@
 I design, build and ship complete products with Claude Code.
 I'm not a traditional engineer. I decide what to build, set the rules, check the work and ship it. AI coding agents write most of the code.
 
-Before building, I spent 15 years in product and growth, 11 of them at Bank CIMB Niaga. So I build things people can actually buy.
+Before building, I spent 15 years in product and growth, so I build things people can actually buy.
 
 📍 Jakarta, Indonesia (GMT+7) · 🗣️ English, Indonesian, Korean and Mandarin (basic) · 💼 [LinkedIn](https://www.linkedin.com/in/aldhanyalashi/)
 
@@ -19,13 +19,13 @@ Before building, I spent 15 years in product and growth, 11 of them at Bank CIMB
 | ⚡ **AI agents & automation** | Agents that draft the work for people to approve · automations that remind, follow up and report on their own · fewer clicks, fewer forgotten tasks, less waiting |
 | 🔁 **AI workflow** | Rulebooks that teach the AI from every mistake · reusable skills · teams of AI agents with clear roles · automated tests and screen checks before anything ships |
 | 📈 **Growth & go-to-market** | Performance marketing (Meta, Google, TikTok) · lifecycle and CRM · co-marketing and licensing partnerships · positioning and launch |
-| 💼 **Business** | Own a P&L and budget · build a business from zero clients · lead a team of 30+ · work in regulated industries like banking |
+| 💼 **Business** | Own a P&L and budget · build a business from zero clients · lead a team of 30+ |
 
 ### Impact in numbers
 
-| 1M+ | USD 4.3M | USD 30K / month | 3 | 1,000+ |
+| 3 | 12 | 15+ | 1,000+ | 4 |
 | :---: | :---: | :---: | :---: | :---: |
-| new bank customers a year at CIMB Niaga | yearly marketing budget owned | agency revenue, built from zero clients | AI products built solo | automated tests guarding Scripta |
+| AI products built solo | big-team features shipped (see below) | AI agents in WENOTIFT's data layer | automated tests guarding Scripta | languages in WENOTIFT |
 
 ### Tools
 
