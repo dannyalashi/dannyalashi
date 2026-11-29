@@ -7,8 +7,29 @@ I'm not a traditional engineer. I decide what to build, set the rules, check the
 
 Before building, I spent 15 years in product and growth, 11 of them at Bank CIMB Niaga. So I build things people can actually buy.
 
-📍 Jakarta, Indonesia (GMT+7) · Remote-first · Open to relocating (Singapore, Dubai, EU, US)
-💼 [LinkedIn](https://www.linkedin.com/in/aldhanyalashi/)
+💼 [LinkedIn](https://www.linkedin.com/in/aldhanyalashi/) · 📄 [One-page CV (PDF)](Aldhany-Alashi-CV.pdf)
+
+### At a glance
+
+| | |
+| --- | --- |
+| **Looking for** | AI Product Builder · AI Product Manager · Product-Led Growth · Product Marketing and Go-to-Market roles at AI and tech companies |
+| **Available** | Immediately |
+| **Where** | Remote-first from Jakarta (GMT+7). Overlaps Singapore and Australia business hours, Europe's mornings and US late afternoons |
+| **Relocation** | Open to Singapore, Dubai, the EU and the US |
+| **Languages** | English (fluent, UK-educated) · Indonesian (native) · Korean and Mandarin (basic) |
+
+### Impact in numbers
+
+| 1M+ | USD 4.3M | USD 30K / month | 3 | 1,000+ |
+| :---: | :---: | :---: | :---: | :---: |
+| new bank customers a year at CIMB Niaga | yearly marketing budget owned | agency revenue, built from zero clients | AI products built solo | automated tests guarding Scripta |
+
+### Tools
+
+**Build:** <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code"> <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"> <img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe"> <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
+
+**Growth:** <img src="https://img.shields.io/badge/Meta_Ads-0866FF?style=for-the-badge&logo=meta&logoColor=white" alt="Meta Ads"> <img src="https://img.shields.io/badge/Google_Ads-4285F4?style=for-the-badge&logo=googleads&logoColor=white" alt="Google Ads"> <img src="https://img.shields.io/badge/GA4-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="GA4"> <img src="https://img.shields.io/badge/TikTok_Ads-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok Ads">
 
 ---
 
