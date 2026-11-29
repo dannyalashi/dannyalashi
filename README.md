@@ -7,17 +7,7 @@ I'm not a traditional engineer. I decide what to build, set the rules, check the
 
 Before building, I spent 15 years in product and growth, 11 of them at Bank CIMB Niaga. So I build things people can actually buy.
 
-💼 [LinkedIn](https://www.linkedin.com/in/aldhanyalashi/) · 📄 [One-page CV (PDF)](Aldhany-Alashi-CV.pdf)
-
-### At a glance
-
-| | |
-| --- | --- |
-| **Looking for** | AI Product Builder · AI Product Manager · Product-Led Growth · Product Marketing and Go-to-Market roles at AI and tech companies |
-| **Available** | Immediately |
-| **Where** | Remote-first from Jakarta (GMT+7). Overlaps Singapore and Australia business hours, Europe's mornings and US late afternoons |
-| **Relocation** | Open to Singapore, Dubai, the EU and the US |
-| **Languages** | English (fluent, UK-educated) · Indonesian (native) · Korean and Mandarin (basic) |
+📍 Jakarta, Indonesia · 💼 [LinkedIn](https://www.linkedin.com/in/aldhanyalashi/)
 
 ### Impact in numbers
 
