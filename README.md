@@ -80,9 +80,7 @@ Bring a transcript, or record from your browser, and Scripta turns it into a sum
 
 Like ChatGPT or Claude, but it only knows me. Ask it about my work and it answers from my own data: my CV, my portfolio, this GitHub page and my case studies. If the answer isn't there, it says so instead of guessing.
 
-![alashi.site: ask anything, with suggested questions for hiring managers, recruiters, investors and partners](site-1-home.jpg)
-
-![An answer is a small page: a yes or no verdict, the reasoning, and the work that proves it](site-2-answer.jpg)
+![alashi.site in use: a question, an answer as a small page with a verdict and the work behind it, then a follow-up](site-demo.gif)
 
 <p align="center"><img src="site-4-home-phone.jpg" width="320" alt="alashi.site on a phone">&nbsp;&nbsp;&nbsp;<img src="site-3-answer-phone.jpg" width="320" alt="The same answer on a phone"></p>
 
