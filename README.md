@@ -16,6 +16,7 @@ Before building, I spent 15 years in product and growth, 11 of them at Bank CIMB
 | 🧭 **Product** | Turn an idea into a clear spec · decide what to build and what to leave out · design pricing and plans · design screens that work on phone and desktop |
 | 🛠️ **Build with AI** | Ship complete web products end to end with Claude Code: sign-in and security, team roles, payments and subscriptions, email, admin consoles, installable apps, multiple languages |
 | 🤖 **AI features** | AI that answers with checked sources · agents that suggest actions for people to approve · switching between AI providers when one fails · keeping AI costs under control · speech-to-text and translation · a WhatsApp AI assistant |
+| ⚡ **AI agents & automation** | Agents that draft the work for people to approve · automations that remind, follow up and report on their own · fewer clicks, fewer forgotten tasks, less waiting |
 | 🔁 **AI workflow** | Rulebooks that teach the AI from every mistake · reusable skills · teams of AI agents with clear roles · automated tests and screen checks before anything ships |
 | 📈 **Growth & go-to-market** | Performance marketing (Meta, Google, TikTok) · lifecycle and CRM · co-marketing and licensing partnerships · positioning and launch |
 | 💼 **Business** | Own a P&L and budget · build a business from zero clients · lead a team of 30+ · work in regulated industries like banking |
@@ -112,6 +113,32 @@ Two-step sign-in, a check against leaked passwords, bot protection, data separat
 
 **🌏 Four languages** · *WENOTIFT*
 The product works in English, Korean, Japanese and Chinese.
+
+---
+
+## AI agents and automation
+
+Built to take friction out of the work: less copying, chasing and remembering.
+
+**🤖 Agents that do the first draft**
+- **Sofia (Scripta)** prepares a meeting on her own: writes the summary and finds the decisions and action items as soon as a transcript arrives, ready for one-click approval.
+- **Sofia (Scripta)** answers questions across all meetings, drafts chase-up emails, and answers support questions first, handing over to a person only when she can't help.
+- **Hana (WENOTIFT)** runs agents for campaigns, listings, deals and partnerships: she shortlists partners, drafts listings and proposals, and checks deals.
+- **Sosi (Sosmed AI)** serves a shop's customers on WhatsApp and Instagram: answers questions, takes orders and payments, books tables, and drafts replies for the owner.
+- **A six-agent team** writes, edits, fact-checks and publishes Scripta's blog.
+
+**⚙️ Automations that run on their own**
+- A morning email with each person's tasks due today, sent at 8am in their own time zone.
+- A nudge when a meeting ended but nobody wrote the minutes, and a recap email to attendees when they're final.
+- Reply "done" to a task email and the task updates itself. No log-in needed.
+- Task reminders before the due date, and a weekly digest of open and finished work.
+- Onboarding emails timed to each person's progress, and AI-matched partner alerts sent daily.
+- Minutes saved to the team's Google Drive and posted to Slack when they're final.
+- Hourly health checks that email me when sign-ups, emails or scheduled jobs stop working.
+
+**🛡️ With guardrails**
+- Agents suggest, people decide. Nothing an agent finds is saved or sent without a person's yes.
+- Every AI answer is checked against its source, and every agent run counts against a budget.
 
 ---
 
