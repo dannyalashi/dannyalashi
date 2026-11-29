@@ -74,6 +74,33 @@ Bring a transcript, or record from your browser, and Scripta turns it into a sum
 
 ---
 
+## My own AI assistant: alashi.site
+
+**[www.alashi.site](https://www.alashi.site)** · private, link on request · built solo with Claude Code
+
+Like ChatGPT or Claude, but it only knows me. Ask it about my work and it answers from my own data: my CV, my portfolio, this GitHub page and my case studies. If the answer isn't there, it says so instead of guessing.
+
+![alashi.site: ask anything, with suggested questions for hiring managers, recruiters, investors and partners](site-1-home.jpg)
+
+![An answer is a small page: a yes or no verdict, the reasoning, and the work that proves it](site-2-answer.jpg)
+
+<p align="center"><img src="site-3-answer-phone.jpg" width="280" alt="The same answer on a phone"></p>
+
+<details>
+<summary><b>How it works</b></summary>
+
+- **My data, a hosted model.** It runs on Claude. I didn't train a model: every question goes in with my full record, and the model is told to use nothing else. The whole record fits in one prompt, so there's no vector database to keep in sync, and prompt caching keeps it fast and cheap.
+- **It can't make up facts.** The AI chooses which evidence to show. The cards, numbers and roles on screen come from my own data, not from the model. Every claim links to its source, and a link that doesn't resolve is dropped.
+- **Answers are pages, not chat bubbles.** Each answer can show a verdict, the work behind it, my roles, the figures, and what to ask next.
+- **It checks a job against my record.** Paste a job description and it checks every requirement on its own, in parallel, with a verdict and a source for each, including the ones I can't back up.
+- **Fast and low cost.** Common questions have answers I wrote and approved, with no AI call. The first AI answer to a new question is saved and reused, and I review what's saved. Each visitor has an hourly limit, and the site has a daily one.
+- **One link per application.** Each company gets its own signed link. The site greets them by company name and prepares a brief on what in my record matters to them, before they even open it. I can switch off one link without touching the others.
+- **My side of it.** An admin console shows which links were opened and what was asked. I get an email when a link starts behaving like a real application, and a morning summary. A job agent scores new roles against my record every day and never applies on its own. Interview practice marks my spoken answers and flags any claim that isn't in my record.
+
+</details>
+
+---
+
 ## The hardest things I built
 
 Features you usually see from big, well-funded product teams. I built each one solo with Claude Code, and each one runs in production.
