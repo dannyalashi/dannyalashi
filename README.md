@@ -1,52 +1,142 @@
 # Hi, I'm Alashi
 
-**A growth leader who builds.**
+**An AI-native builder.**
 
-15 years growing consumer products, 11 of them at Bank CIMB Niaga (CIMB Group).
-Now I design, build and ship complete AI products on my own, with Claude Code as my engineering team.
+I design, build and ship complete products with Claude Code.
+I'm not a traditional engineer. I decide what to build, set the rules, check the work and ship it. AI coding agents write most of the code.
+
+Before building, I spent 15 years in product and growth, 11 of them at Bank CIMB Niaga. So I build things people can actually buy.
 
 📍 Jakarta, Indonesia (GMT+7) · Remote-first · Open to relocating (Singapore, Dubai, EU, US)
+💼 [LinkedIn](https://www.linkedin.com/in/aldhanyalashi/)
 
 ---
 
-## What I've shipped
+## Featured: Scripta
 
-| Product | What it does |
-| --- | --- |
-| **[Scripta](https://www.scripta.cloud)** | An AI meeting workspace. Bring a transcript, or record in the browser, and get a summary, the decisions with their reasons, and action items with owners and dates. |
-| **[WENOTIFT](https://www.wenotift.com)** | An AI platform where brands find, sign and run partnerships with artists. Vella is the exchange, Scena is the partner workspace and Patron is the brand workspace. Carrying live Korean and Japanese deal flow. |
-| **Cultiq** | WENOTIFT's artist data layer: 1,000+ artists, 65 markets, 15+ AI agents for discovery, risk and deal benchmarking. |
-| **[Sosmed AI](https://www.sosmed.io)** | A WhatsApp AI assistant and dashboard for Indonesian small businesses. |
+**[www.scripta.cloud](https://www.scripta.cloud)** · An AI meeting workspace I designed, built and launched solo.
 
-Built solo: strategy, product, build and go-to-market.
-The code is private. I'm happy to walk through any of it on a call.
+Bring a transcript, or record from your browser, and Scripta turns it into a summary, the decisions with their reasons, and action items with owners and dates. Nothing of Scripta's ever joins your call.
 
-## What's running in production
+![The Scripta dashboard: what needs attention today, upcoming meetings, tasks and recent decisions](1-dashboard.jpg)
 
-- Subscriptions and payments with Stripe, including partner payouts
-- Sign-in with two-step verification and bot protection
-- Transactional and lifecycle email
-- AI features across several model providers, with usage limits and automatic fallback
-- In-browser recording and transcription
-- Roles and permissions for teams
-- Installable web apps (PWA)
+<p align="center"><img src="2-dashboard-phone.jpg" width="280" alt="The same dashboard on a phone"></p>
 
-**Stack:** Next.js · React · TypeScript · Supabase / Postgres · Stripe · Resend · Vercel ·
-Claude, OpenAI, Gemini and DeepSeek APIs
+<sub>Screens shown with sample data. The people and companies are made up.</sub>
+
+**What's live:** sign-up with two-step verification and bot protection · team workspaces with four roles · AI summaries, minutes and decision extraction · an in-app AI assistant · browser recording and speech-to-text · four plans through Stripe · invites, reminders and recap emails · passcode-protected share links · a staff admin console · installable on a phone.
+
+![Scripta's homepage](3-home-hero.jpg)
+
+<details>
+<summary><b>Product decisions I made, and why</b></summary>
+
+- **No bot in the call.** People record from their own browser or bring any transcript. That became the main positioning line.
+- **The AI suggests, people decide.** Nothing the AI finds is saved until a person approves it.
+- **Every decision shows its proof.** Each one comes with the exact quote it came from, and Scripta checks the quote is really in the transcript. If it isn't, the item is dropped.
+- **Nothing fake on screen.** No invented numbers, customers or features. If something isn't built yet, the product says so.
+- **Meter the expensive part.** Meetings are unlimited. Plans limit AI work, which is where the cost is, and every limit was set so each plan stays profitable at full use.
+
+</details>
+
+<details>
+<summary><b>Problems I found and fixed</b></summary>
+
+- **A bot used the signup form to spam strangers.** I added human verification to the four forms that send email. The attacker kept trying for weeks and every attempt was refused.
+- **Signup was quietly broken for ten days.** A user complained, which is how I found it. I then added an hourly check that watches for accounts stuck halfway, so the system catches the next one, not a customer.
+- **Recording worked in testing but never in real use.** Three problems sat one after another, each hiding the next. Showing the real error instead of a vague one is what exposed each one.
+- **The AI assistant failed for its first nine days.** Its output format broke a rule one AI provider enforces. Now every AI error logs the provider's real message, and a test checks every format against that rule.
+
+</details>
+
+---
+
+## The hardest things I built
+
+Features you usually see from big, well-funded product teams. I built each one solo with Claude Code, and each one runs in production.
+
+**✍️ E-signing, like DocuSign** · *WENOTIFT*
+Contracts with several signers, signing fields and drawn signatures, verification codes by email or WhatsApp, templates, bulk send, reminders, ID checks, and a digital seal on the finished document.
+
+**📂 Tracked data rooms, like DocSend** · *WENOTIFT*
+One private link per reader, with passcodes, watermarks and download control, and a record of who opened it and how long they spent on each page.
+
+**💳 Marketplace payments, like Airbnb or Upwork** · *WENOTIFT, Scripta*
+The brand pays, WENOTIFT holds the money until the work is confirmed, then releases it to the partner's bank through Stripe Connect. Receipts carry a verification seal and QR code.
+
+**🔑 One sign-in across several products, like a Google account** · *WENOTIFT*
+One login for Vella, Scena and Patron on separate subdomains. Each account can only open the side it belongs to, and the database itself enforces it.
+
+**🧠 Meeting AI that proves its work** · *Scripta*
+Turns a meeting into decisions and action items. Every decision carries the exact quote it came from, checked against the transcript, including in Japanese, Korean and Chinese.
+
+**🤖 AI assistants that answer and act** · *Scripta (Sofia), WENOTIFT (Hana)*
+Answer questions across a whole workspace with checked sources, and suggest actions like "set a due date" or "file this under a project". Nothing happens until a person approves it.
+
+**💬 A WhatsApp AI that runs a small shop** · *Sosmed AI*
+Sosi answers customers on WhatsApp and Instagram, takes orders, sends QRIS payment links, books tables, tracks loyalty points and sends receipts. Shop owners can run their business by chatting with it too.
+
+**📧 Reply to an email to update a task, like Linear or GitHub** · *Scripta*
+Reply "done" or "blocked" to a task email and the task updates itself. Every address is signed, so nobody can update a task they don't own.
+
+**💰 Subscription billing that handles the messy cases** · *Scripta*
+Plans, extra seats, add-ons, mid-month upgrades, failed-payment emails, and usage limits per plan, all kept in sync by Stripe's events.
+
+**⚙️ AI that keeps working when a provider goes down** · *Scripta*
+If one AI provider fails, the request moves to the next one automatically. Every AI call is metered, so each plan stays profitable.
+
+**🛡️ Security and admin, done properly** · *Scripta*
+Two-step sign-in, a check against leaked passwords, bot protection, data separated by team in the database, and a staff console with roles, approvals and an audit log.
+
+**🌏 Four languages** · *WENOTIFT*
+The product works in English, Korean, Japanese and Chinese.
+
+---
 
 ## How I build with AI
 
-- **I own the decisions.** I write the spec, choose what ships and test it myself. Claude Code writes most of the code.
-- **Every product keeps a rulebook.** Each repo has a `CLAUDE.md` of rules learned from real failures, so the same mistake doesn't happen twice.
-- **Tests guard what matters.** Before I trust a test, I break the code on purpose to prove the test catches it.
-- **Nothing fake on screen.** No invented numbers, customers or features. If something isn't built yet, the product says so.
+![How Scripta turns a meeting into decisions and action items](4-features.jpg)
 
-## Before I built
+1. **I write the spec, Claude Code builds it.** Every feature starts in plain language: what it's for, who uses it, what it must never do. I check every change on screen at phone and desktop sizes before it ships.
+2. **A rulebook that grows with every mistake.** Each project keeps a `CLAUDE.md` file that Claude Code reads at the start of every session. When something breaks, the lesson goes in, so it doesn't happen twice. Scripta's has grown past 13,000 lines.
+3. **Skills for work that repeats.** Written instructions for recurring jobs like email layout, phone layouts, pricing rules and anything that deletes data, so they're done the same way every time.
+4. **A team of agents.** Scripta's blog is written by six AI agents with clear roles: product manager, planner, writer, editor, editor-in-chief and verifier. A post goes live only if every step passes.
+5. **Trust is earned with tests.** Over 1,000 automated tests, and I break the code on purpose before I trust a test. If it doesn't fail, it isn't protecting anything.
 
-- **Bank CIMB Niaga:** acquired over 1 million new bank customers a year and owned a USD 4.3M marketing budget. Launched OCTO Savers, the bank's first fully digital savings product. Built co-marketing with Grab, Shopee and Gojek.
-- **Mantratiga Group:** co-founded an agency and grew it from no clients to USD 30K monthly revenue, with 30+ staff.
-- **Earlier:** Allianz, HSBC and NatWest UK.
+---
 
-## Get in touch
+## Other things I've built
 
-[LinkedIn](https://www.linkedin.com/in/aldhanyalashi/) · Full profile and case studies at [alashi.site](https://www.alashi.site) (link on request)
+**[WENOTIFT](https://www.wenotift.com)**
+An AI platform where brands find, sign and run partnerships with artists. Vella is the exchange, Scena is the partner workspace and Patron is the brand workspace. Carrying live Korean and Japanese deal flow.
+
+![Vella brand dashboard: briefs, AI-matched opportunities, active partnerships and what needs attention](wenotift-1-vella-brand-dashboard.jpg)
+
+![Vella partner dashboard: listings, incoming brand requests and brand demand](wenotift-2-vella-partner-dashboard.jpg)
+
+![The three WENOTIFT workspaces: Scena for partners, Patron for brands, Vella the exchange](wenotift-4-home-products.jpg)
+
+<sub>WENOTIFT dashboards shown with sample data. The brands, events and people are made up.</sub>
+
+**Cultiq**
+WENOTIFT's artist data layer: 1,000+ artists, 65 markets, 15+ AI agents for discovery, risk and deal benchmarking.
+
+**[Sosmed AI](https://www.sosmed.io)**
+A WhatsApp AI assistant and dashboard for Indonesian small businesses: cafes, restaurants, salons, clinics, shops and more. Sosi, the AI assistant, answers customers, takes orders and bookings, and drafts replies for the owner to approve.
+
+![Sosmed AI owner dashboard: orders to act on, sales and best-selling items](sosmed-1-dashboard.jpg)
+
+![Sosmed AI WhatsApp inbox: Sosi drafts a reply for the owner to review before it's sent](sosmed-2-ai-inbox.jpg)
+
+<p align="center"><img src="sosmed-3-customer-menu.jpg" width="280" alt="The menu customers open on their phone to order"></p>
+
+<sub>Sosmed AI screens use the product's built-in demo shop. The shop, people and numbers are made up.</sub>
+
+---
+
+**Stack:** Next.js · React · TypeScript · Supabase (Postgres) · Stripe · Resend · Vercel ·
+AI from Anthropic, OpenAI, Gemini and DeepSeek, with automatic fallback · speech-to-text from xAI
+
+The code is private. I'm happy to walk through it, and how I work with Claude Code, on a call.
+
+**Get in touch:** [LinkedIn](https://www.linkedin.com/in/aldhanyalashi/) · Full profile at [alashi.site](https://www.alashi.site) (link on request)
