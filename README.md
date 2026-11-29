@@ -9,6 +9,16 @@ Before building, I spent 15 years in product and growth, 11 of them at Bank CIMB
 
 📍 Jakarta, Indonesia · 💼 [LinkedIn](https://www.linkedin.com/in/aldhanyalashi/)
 
+### At a glance
+
+| | |
+| --- | --- |
+| **Looking for** | AI Product Builder · AI Product Manager · Product-Led Growth · Product Marketing and Go-to-Market roles at AI and tech companies |
+| **Available** | Immediately |
+| **Where** | Remote-first from Jakarta (GMT+7). Overlaps Singapore and Australia business hours, Europe's mornings and US late afternoons |
+| **Relocation** | Open to Singapore, Dubai, the EU and the US |
+| **Languages** | English (fluent, UK-educated) · Indonesian (native) · Korean and Mandarin (basic) |
+
 ### Impact in numbers
 
 | 1M+ | USD 4.3M | USD 30K / month | 3 | 1,000+ |
