@@ -37,16 +37,16 @@ Before building, I spent 15 years in product and growth, so I build things peopl
 
 ## Growth and marketing
 
-15 years growing consumer businesses before I started building: most of it in digital banking, from Assistant Manager to AVP, Digital & Growth Marketing, then co-founding a creative and digital advertising agency.
+15 years growing consumer businesses before I started building. Most of it was 11 years at Bank CIMB Niaga (CIMB Group), from Assistant Manager to AVP, Digital & Growth Marketing.
 
 | Area | What I did |
 | --- | --- |
-| 🚀 **Acquisition** | Large-scale customer acquisition through paid social, search and partner platforms, judged on customers who actually used the product |
-| 💳 **Product growth** | Growth and go-to-market for a mobile app, a web platform, an e-money wallet and a fully digital savings product |
-| 💰 **Budget** | Owned a full-funnel budget that grew year on year because results were measured and proven |
-| 🤝 **Partnerships** | Entertainment licensing, e-commerce, super-app and telecom partnerships, activated in schools and on partner platforms |
-| 🎯 **Go-to-market** | Launches, positioning and work with a central bank working group on national adoption of a payment system |
-| 🏢 **Agency** | Built an agency from no clients with a team of 30+, led by creator, content and performance marketing |
+| 🚀 **Acquisition** | Over 1 million new bank customers a year through paid social, search and partner platforms · active users from 4.5M to 5.2M |
+| 💳 **Product growth** | Mobile transaction value up 74% · online savings acquisition up 50%+ · a fully digital savings product scaled to 5M+ monthly web visitors at a 2% conversion rate |
+| 💰 **Budget** | Owned the full-funnel budget for digital and growth marketing, grown year on year on results |
+| 🤝 **Partnerships** | First-of-kind Marvel and Disney licensing partnerships across 1,000+ schools in 20 cities · Grab, Shopee and Gojek, with branded search up 59%+ |
+| 🎯 **Go-to-market** | Launch and go-to-market for the bank's first fully digital savings product · six years on Bank Indonesia's national payments working group |
+| 🏢 **Agency** | Co-founded Mantratiga Group: no clients to USD 30K a month with a team of 30+, 60%+ of revenue from creator, content and performance marketing |
 
 📚 **Open source:** [marketing-skills](https://github.com/dannyalashi/marketing-skills), eleven playbooks that teach AI agents to do this work the way I do it: campaign briefs, performance reviews, lifecycle sequences, go-to-market, partnership pitches, SEO for Google and AI search, short-form video, AI video production (ChatGPT images, Google Flow, Claude and ElevenLabs), email automation, WhatsApp and Instagram, and a WhatsApp AI agent.
 
