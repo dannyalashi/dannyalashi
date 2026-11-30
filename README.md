@@ -48,7 +48,7 @@ Before building, I spent 15 years in product and growth, so I build things peopl
 | 🎯 **Go-to-market** | Launch and go-to-market for the bank's first fully digital savings product · six years on Bank Indonesia's national payments working group |
 | 🏢 **Agency** | Co-founded Mantratiga Group: no clients to USD 30K a month with a team of 30+, 60%+ of revenue from creator, content and performance marketing |
 
-📚 **Open source:** [marketing-skills](https://github.com/dannyalashi/marketing-skills), seven playbooks that teach AI agents to do this work the way I do it: campaign briefs, performance reviews, lifecycle sequences, go-to-market, partnership pitches, SEO for Google and AI search, and short-form video.
+📚 **Open source:** [marketing-skills](https://github.com/dannyalashi/marketing-skills), ten playbooks that teach AI agents to do this work the way I do it: campaign briefs, performance reviews, lifecycle sequences, go-to-market, partnership pitches, SEO for Google and AI search, short-form video, email automation, WhatsApp and Instagram, and a WhatsApp AI agent.
 
 ---
 
