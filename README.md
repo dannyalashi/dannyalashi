@@ -31,7 +31,22 @@ Before building, I spent 15 years in product and growth, so I build things peopl
 
 **Build:** <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code"> <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor"> <img src="https://img.shields.io/badge/Codex-412991?style=for-the-badge&logo=openai&logoColor=white" alt="Codex"> <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"> <img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe"> <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
 
-**Growth:** <img src="https://img.shields.io/badge/Meta_Ads-0866FF?style=for-the-badge&logo=meta&logoColor=white" alt="Meta Ads"> <img src="https://img.shields.io/badge/Google_Ads-4285F4?style=for-the-badge&logo=googleads&logoColor=white" alt="Google Ads"> <img src="https://img.shields.io/badge/GA4-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="GA4"> <img src="https://img.shields.io/badge/TikTok_Ads-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok Ads">
+**Growth:** <img src="https://img.shields.io/badge/Meta_Ads-0866FF?style=for-the-badge&logo=meta&logoColor=white" alt="Meta Ads"> <img src="https://img.shields.io/badge/Google_Ads-4285F4?style=for-the-badge&logo=googleads&logoColor=white" alt="Google Ads"> <img src="https://img.shields.io/badge/GA4-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="GA4"> <img src="https://img.shields.io/badge/TikTok_Ads-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok Ads"> <img src="https://img.shields.io/badge/Tag_Manager-246FDB?style=for-the-badge&logo=googletagmanager&logoColor=white" alt="Google Tag Manager"> <img src="https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white" alt="Looker Studio">
+
+---
+
+## Growth and marketing
+
+15 years growing consumer businesses before I started building. Most of it was 11 years at Bank CIMB Niaga (CIMB Group), from Assistant Manager to AVP, Digital & Growth Marketing.
+
+| Area | What I did |
+| --- | --- |
+| 🚀 **Acquisition** | Over 1 million new bank customers a year through paid social, search and partner platforms · active users from 4.5M to 5.2M |
+| 💳 **Product growth** | Mobile transaction value up 74% · online savings acquisition up 50%+ · a fully digital savings product scaled to 5M+ monthly web visitors at a 2% conversion rate |
+| 💰 **Budget** | Owned a USD 4.3M full-funnel budget, grown from USD 1.5M on results |
+| 🤝 **Partnerships** | First-of-kind Marvel and Disney licensing partnerships across 1,000+ schools in 20 cities · Grab, Shopee and Gojek, with branded search up 59%+ |
+| 🎯 **Go-to-market** | Launch and go-to-market for the bank's first fully digital savings product · six years on Bank Indonesia's national payments working group |
+| 🏢 **Agency** | Co-founded Mantratiga Group: no clients to USD 30K a month with a team of 30+, 60%+ of revenue from creator, content and performance marketing |
 
 ---
 
