@@ -168,6 +168,7 @@ Built to take friction out of the work: less copying, chasing and remembering.
 - **Hana (WENOTIFT)** runs agents for campaigns, listings, deals and partnerships: she shortlists partners, drafts listings and proposals, and checks deals.
 - **Sosi (Sosmed AI)** serves a shop's customers on WhatsApp and Instagram: answers questions, takes orders and payments, books tables, and drafts replies for the owner.
 - **A six-agent team** writes, edits, fact-checks and publishes Scripta's blog.
+- **Hana in WENOTIFT's GTM workspace** drafts outreach, researches target brands and turns meeting notes into next steps. A person reviews and sends every message.
 
 **⚙️ Automations that run on their own**
 - A morning email with each person's tasks due today, sent at 8am in their own time zone.
@@ -208,6 +209,13 @@ An AI platform where brands find, sign and run partnerships with artists. Vella 
 ![Vella partner dashboard: listings, incoming brand requests and brand demand](wenotift-2-vella-partner-dashboard.jpg)
 
 ![The three WENOTIFT workspaces: Scena for partners, Patron for brands, Vella the exchange](wenotift-4-home-products.jpg)
+
+**WENOTIFT's own GTM workspace** (internal, staff only)
+The go-to-market system I sell WENOTIFT with, modelled on how growth teams use HubSpot, Apollo and Clay. Every target brand gets a priority score from fit, intent and engagement, with each point explained. The pipeline has a weighted forecast and flags deals that have gone quiet. Replies are sorted by intent, and the AI drafts outreach for a person to send. No bought contact lists, and no AI that sends on its own.
+
+![WENOTIFT GTM Command Center: target accounts, pipeline value and weighted forecast, win rate, next actions and the hottest accounts](wenotift-5-gtm-command-center.jpg)
+
+![WENOTIFT Target Accounts: brands ranked by priority score, with one account's fit, intent and engagement broken down point by point](wenotift-6-gtm-target-accounts.jpg)
 
 <sub>WENOTIFT dashboards shown with sample data. The brands, events and people are made up.</sub>
 
