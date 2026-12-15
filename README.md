@@ -129,7 +129,7 @@ Made for the phone first.
 **What's in it:**
 - **Three languages, real exam paths.** Korean (Hangul, TOPIK), Mandarin (pinyin and tones, HSK) and Japanese (kana, JLPT N5 and N4), each with a placement check, so you start at your level.
 - **Lessons in units.** Words with romanization, grammar with common mistakes, dialogues, listening and practice, then a quiz to prove each level.
-- **An AI tutor you talk to.** Live voice conversation for speaking practice, with explanations in English or Indonesian.
+- **An AI tutor you talk to.** Live voice conversation for speaking practice, with explanations in English.
 - **Vocabulary that comes back.** Words from finished lessons go into a review notebook with spaced repetition.
 - **Recorded audio.** Lesson words and dialogues are voiced once with AI text-to-speech and reused everywhere; the phone's own voice is the fallback.
 - **Costs under control.** Every AI call is metered and checked against a spending limit before it runs. Sign-in uses passkeys.
