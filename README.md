@@ -116,6 +116,30 @@ Like ChatGPT or Claude, but it only knows me. Ask it about my work and it answer
 
 ---
 
+## My own language academy: Lingora
+
+A personal AI language academy I'm building for myself, to learn Korean, Mandarin and Japanese. Built solo with AI coding agents, like everything else here.
+
+**Why I built it:** I tried a lot of language apps and none of them fit the way I learn. Some were too much like a game, some too much like a textbook, and none let me move at my own pace across three languages. So I built my own, shaped around how I study.
+
+Made for the phone first.
+
+<p align="center"><img src="lingora-5-home-phone.jpg" width="240" alt="Lingora home: continue where you left off and your lessons">&nbsp;&nbsp;<img src="lingora-7-academy-phone.jpg" width="240" alt="The Academy: choose a language and a level">&nbsp;&nbsp;<img src="lingora-8-path-phone.jpg" width="240" alt="A learning path from the foundation to TOPIK levels"></p>
+
+**What's in it:**
+- **Three languages, real exam paths.** Korean (Hangul, TOPIK), Mandarin (pinyin and tones, HSK) and Japanese (kana, JLPT N5 and N4), each with a placement check, so you start at your level.
+- **Lessons in units.** Words with romanization, grammar with common mistakes, dialogues, listening and practice, then a quiz to prove each level.
+- **An AI tutor you talk to.** Live voice conversation for speaking practice, with explanations in English or Indonesian.
+- **Vocabulary that comes back.** Words from finished lessons go into a review notebook with spaced repetition.
+- **Recorded audio.** Lesson words and dialogues are voiced once with AI text-to-speech and reused everywhere; the phone's own voice is the fallback.
+- **Costs under control.** Every AI call is metered and checked against a spending limit before it runs. Sign-in uses passkeys.
+
+<p align="center"><img src="lingora-6-tutor-phone.jpg" width="240" alt="The AI tutor: tap the microphone and talk">&nbsp;&nbsp;<img src="lingora-9-review-phone.jpg" width="240" alt="Vocabulary review with spaced repetition"></p>
+
+<sub>All lesson content is my own. Lingora isn't affiliated with any exam board or publisher. Screens show a fresh account, so progress is empty.</sub>
+
+---
+
 ## The hardest things I built
 
 Features you usually see from big, well-funded product teams. I built each one solo with AI coding agents, mostly Claude Code, and each one runs in production.
