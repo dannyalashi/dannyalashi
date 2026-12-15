@@ -7,7 +7,7 @@ I'm not a traditional engineer. I decide what to build, set the rules, check the
 
 Before building, I spent 15 years in product and growth, so I build things people can actually buy.
 
-📍 Jakarta, Indonesia (GMT+7) · 🗣️ English, Indonesian, Korean and Mandarin (basic) · 💼 [LinkedIn](https://www.linkedin.com/in/aldhanyalashi/)
+📍 Jakarta, Indonesia (GMT+7) and San Fransisco, California, USA · 🗣️ English, Indonesian, Korean and Mandarin (basic) · 💼 [LinkedIn](https://www.linkedin.com/in/aldhanyalashi/)
 
 ### What I can do
 
