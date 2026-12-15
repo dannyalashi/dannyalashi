@@ -120,6 +120,8 @@ Like ChatGPT or Claude, but it only knows me. Ask it about my work and it answer
 
 A personal AI language academy I'm building for myself, to learn Korean, Mandarin and Japanese. Built solo with AI coding agents, like everything else here.
 
+**Why I built it:** I tried a lot of language apps and none of them fit the way I learn. Some were too much like a game, some too much like a textbook, and none let me move at my own pace across three languages. So I built my own, shaped around how I study.
+
 Made for the phone first.
 
 <p align="center"><img src="lingora-5-home-phone.jpg" width="240" alt="Lingora home: continue where you left off and your lessons">&nbsp;&nbsp;<img src="lingora-7-academy-phone.jpg" width="240" alt="The Academy: choose a language and a level">&nbsp;&nbsp;<img src="lingora-8-path-phone.jpg" width="240" alt="A learning path from the foundation to TOPIK levels"></p>
