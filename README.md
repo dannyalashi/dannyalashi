@@ -2,7 +2,7 @@
 
 **An AI-native builder.**
 
-I design, build and ship complete products with AI coding agents: mostly Claude Code (about 80% of the work), plus Cursor, Codex, Antigravity and Gemini.
+I design, build and ship complete products with AI coding agents: mostly Claude Code (about 80% of the work), plus Cursor, Codex and Antigravity.
 I'm not a traditional engineer. I decide what to build, set the rules, check the work and ship it. AI coding agents write most of the code.
 
 Before building, I spent 15 years in product and growth, so I build things people can actually buy.
@@ -14,7 +14,7 @@ Before building, I spent 15 years in product and growth, so I build things peopl
 | Area | Abilities |
 | --- | --- |
 | 🧭 **Product** | Turn an idea into a clear spec · decide what to build and what to leave out · design pricing and plans · design screens that work on phone and desktop |
-| 🛠️ **Build with AI** | Ship complete web products end to end with AI coding agents (Claude Code, Cursor, Codex, Antigravity, Gemini): sign-in and security, team roles, payments and subscriptions, email, admin consoles, installable apps, multiple languages |
+| 🛠️ **Build with AI** | Ship complete web products end to end with AI coding agents (Claude Code, Cursor, Codex, Antigravity): sign-in and security, team roles, payments and subscriptions, email, admin consoles, installable apps, multiple languages |
 | 🤖 **AI features** | AI that answers with checked sources · agents that suggest actions for people to approve · switching between AI providers when one fails · keeping AI costs under control · speech-to-text and translation · a WhatsApp AI assistant |
 | ⚡ **AI agents & automation** | Agents that draft the work for people to approve · automations that remind, follow up and report on their own · fewer clicks, fewer forgotten tasks, less waiting |
 | 🔁 **AI workflow** | Rulebooks that teach the AI from every mistake · reusable skills · teams of AI agents with clear roles · automated tests and screen checks before anything ships |
@@ -29,7 +29,7 @@ Before building, I spent 15 years in product and growth, so I build things peopl
 
 ### Tools
 
-**Build:** <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code"> <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor"> <img src="https://img.shields.io/badge/Codex-412991?style=for-the-badge&logo=openai&logoColor=white" alt="Codex"> <img src="https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Antigravity"> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"> <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"> <img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe"> <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
+**Build:** <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code"> <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor"> <img src="https://img.shields.io/badge/Codex-412991?style=for-the-badge&logo=openai&logoColor=white" alt="Codex"> <img src="https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Antigravity"> <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"> <img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe"> <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
 
 **Growth:** <img src="https://img.shields.io/badge/Meta_Ads-0866FF?style=for-the-badge&logo=meta&logoColor=white" alt="Meta Ads"> <img src="https://img.shields.io/badge/Google_Ads-4285F4?style=for-the-badge&logo=googleads&logoColor=white" alt="Google Ads"> <img src="https://img.shields.io/badge/GA4-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="GA4"> <img src="https://img.shields.io/badge/TikTok_Ads-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok Ads"> <img src="https://img.shields.io/badge/Tag_Manager-246FDB?style=for-the-badge&logo=googletagmanager&logoColor=white" alt="Google Tag Manager"> <img src="https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white" alt="Looker Studio">
 
@@ -213,7 +213,7 @@ Built to take friction out of the work: less copying, chasing and remembering.
 
 ![How Scripta turns a meeting into decisions and action items](4-features.jpg)
 
-1. **I write the spec, AI coding agents build it.** Mostly Claude Code, plus Cursor, Codex, Antigravity and Gemini. Every feature starts in plain language: what it's for, who uses it, what it must never do. I check every change on screen at phone and desktop sizes before it ships.
+1. **I write the spec, AI coding agents build it.** Mostly Claude Code, plus Cursor, Codex and Antigravity. Every feature starts in plain language: what it's for, who uses it, what it must never do. I check every change on screen at phone and desktop sizes before it ships.
 2. **A rulebook that grows with every mistake.** Each project keeps a `CLAUDE.md` file that Claude Code reads at the start of every session. When something breaks, the lesson goes in, so it doesn't happen twice. Scripta's has grown past 13,000 lines.
 3. **Skills for work that repeats.** Written instructions for recurring jobs like email layout, phone layouts, pricing rules and anything that deletes data, so they're done the same way every time.
 4. **A team of agents.** Scripta's blog is written by six AI agents with clear roles: product manager, planner, writer, editor, editor-in-chief and verifier. A post goes live only if every step passes.
