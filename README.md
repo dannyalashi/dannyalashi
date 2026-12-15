@@ -256,11 +256,33 @@ One app to run an Indonesian small business, with a WhatsApp AI assistant built 
 - **Money and delivery.** QRIS payments, vouchers, member points, and courier booking for shop orders.
 - **On every device.** Five Android apps (owner, staff, cashier, kitchen and catering) on top of the web app.
 
+**Owner and admin**
+
 ![Sosmed AI owner dashboard: orders to act on, sales and best-selling items](sosmed-1-dashboard.jpg)
 
-![Sosmed AI WhatsApp inbox: Sosi drafts a reply for the owner to review before it's sent](sosmed-2-ai-inbox.jpg)
+<table>
+<tr>
+<td width="50%"><img src="sosmed-2-ai-inbox.jpg" alt="WhatsApp inbox: Sosi drafts a reply for the owner to review before it's sent"><br><sub><b>WhatsApp inbox.</b> Sosi drafts the reply, the owner sends it.</sub></td>
+<td width="50%"><img src="sosmed-5-ai-marketing.jpg" alt="Sosi Marketing: promo ideas with ready-made posters in the shop's own colours"><br><sub><b>AI marketing.</b> Pick a goal, get a poster, caption and WhatsApp message.</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="sosmed-6-customers-crm.jpg" alt="Members and points: retention, customer lifetime value, RFM segments and AI insights"><br><sub><b>Customers.</b> Retention, lifetime value, segments and what to do next.</sub></td>
+<td width="50%"><img src="sosmed-7-automations.jpg" alt="Automations: order-ready alerts, thank-yous, win-back and points reminders with send and reorder rates"><br><sub><b>Automations.</b> Messages that go out on their own, with reorder rates.</sub></td>
+</tr>
+</table>
 
-<p align="center"><img src="sosmed-4-welcome-phone.jpg" width="320" alt="The shop's welcome screen customers see first">&nbsp;&nbsp;&nbsp;<img src="sosmed-3-customer-menu.jpg" width="320" alt="The menu customers open on their phone to order"></p>
+**Staff apps**
+
+<table>
+<tr>
+<td width="50%"><img src="sosmed-8-pos-cashier.jpg" alt="Cashier app: shift totals, tables, open bills and today's best sellers"><br><sub><b>Cashier.</b> Shift totals, tables, open bills and what needs attention.</sub></td>
+<td width="50%"><img src="sosmed-9-kitchen-screen.jpg" alt="Kitchen display: new, cooking and ready columns with timers and notes"><br><sub><b>Kitchen display.</b> New, cooking and ready, with timers and notes.</sub></td>
+</tr>
+</table>
+
+**On the phone: staff, owner and customer**
+
+<p align="center"><img src="sosmed-10-staff-phone.jpg" width="200" alt="Waiter app: take orders, tables and orders ready to serve">&nbsp;&nbsp;<img src="sosmed-11-owner-phone.jpg" width="200" alt="Owner app: setup steps and today's numbers">&nbsp;&nbsp;<img src="sosmed-4-welcome-phone.jpg" width="200" alt="The shop's welcome screen customers see first">&nbsp;&nbsp;<img src="sosmed-3-customer-menu.jpg" width="200" alt="The menu customers open on their phone to order"></p>
 
 <sub>Sosmed AI screens use the product's built-in demo shop. The shop, people and numbers are made up.</sub>
 
